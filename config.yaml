@@ -1,0 +1,42 @@
+# Mobius Strip Visualization Configuration
+# This file contains all configurable parameters for the animation and visualization
+
+# Mobius Strip Geometry
+mobius:
+  radius: 2.0
+  width: 0.5
+  resolution_u: 200
+  resolution_v: 50
+
+# Animation Settings
+animation:
+  frames_per_loop: 60
+  total_loops: 4
+  trail_max_length: 200
+  frame_duration: 0.05  # seconds per frame (20 FPS)
+
+# Camera Settings
+camera:
+  distance: 3.5
+  height: 2.0
+  zoom: 1.2
+
+# Visual Styling
+visual:
+  strip_color: "#6294F5"
+  point_color: "cyan"
+  trail_color: "cyan"
+  strip_opacity: 0.5
+  trail_opacity: 0.8
+  background_color: "black"
+
+# Rendering Settings
+rendering:
+  window_width: 800
+  window_height: 600
+  simple_window_width: 1024
+  simple_window_height: 768
+  point_size: 15
+  point_radius: 0.08
+  line_width: 1
+  trail_line_width: 4

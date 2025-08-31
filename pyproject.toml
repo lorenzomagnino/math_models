@@ -1,0 +1,19 @@
+[project]
+name = "mobius-strip-visualization"
+version = "0.1.0"
+description = "Interactive 3D visualization of a Mobius strip with holographic styling"
+requires-python = ">=3.8"
+dependencies = [
+    "jax>=0.4.0",
+    "jaxlib>=0.4.0",
+    "pyvista>=0.40.0",
+    "pyqt5>=5.15.0",
+    "numpy>=1.20.0",
+]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=7.0.0",
+    "black>=22.0.0",
+    "flake8>=5.0.0",
+]
